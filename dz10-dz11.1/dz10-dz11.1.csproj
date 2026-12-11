@@ -5,6 +5,7 @@
         <RootNamespace>dz10_dz11._1</RootNamespace>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
+        <OutputType>Exe</OutputType>
     </PropertyGroup>
 
 </Project>
